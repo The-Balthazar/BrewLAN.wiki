@@ -20,7 +20,7 @@
         </tr>
         <tr>
             <td align="right"><strong>Unit ID:</strong></td>
-            <td><code>ssb4401_large</code></td>
+            <td><a href="https://github.com/The-Balthazar/BrewLAN/tree/master/mods/BrewLAN_Units/BrewShields/units/SSB4401/SSB4401_Large_unit.bp"><code>ssb4401_large</code></a></td>
         </tr>
         <tr>
             <td align="right"><strong>Faction:</strong></td>
